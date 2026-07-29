@@ -1,0 +1,72 @@
+:root{
+  --bg:#07110d;--surface:#0d1b15;--surface2:#12251d;--line:#214033;--text:#f5fff9;
+  --muted:#8fa89c;--green:#16d98b;--green-dark:#052e1d;--yellow:#f4ca68;--red:#ff7b7b;
+}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;background:radial-gradient(circle at 80% -10%,#174c35 0,transparent 33%),var(--bg);color:var(--text);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh}
+button,input,select{font:inherit}
+button{cursor:pointer}
+.appShell{max-width:720px;margin:auto;min-height:100vh;padding-bottom:100px}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:calc(22px + env(safe-area-inset-top)) 18px 12px}
+.topbar h1{font-size:29px;margin:3px 0}.topbar h1 span{font-size:24px}
+.eyebrow{margin:0;color:var(--green);font-size:11px;letter-spacing:.16em;font-weight:800}
+.avatar,.largeAvatar{border:1px solid #4f7b67;background:linear-gradient(145deg,#1d5139,#10291e);color:white;display:grid;place-items:center;font-weight:900}
+.avatar{width:45px;height:45px;border-radius:50%;font-size:17px}
+.content{padding:10px 14px}
+.heroCard,.sectionCard,.workoutHeader,.timerCard{border:1px solid var(--line);border-radius:25px;background:linear-gradient(145deg,#11291e,#0a1711);box-shadow:0 14px 40px #0005}
+.heroCard{padding:22px;margin-bottom:14px;position:relative;overflow:hidden}
+.heroCard:after{content:"";position:absolute;width:180px;height:180px;border-radius:50%;background:#16d98b13;right:-55px;top:-65px}
+.heroCard h2{font-size:29px;margin:8px 0}.heroCard p:not(.eyebrow){color:#b9cdc3;max-width:72%;line-height:1.45}
+.heroIcon{position:absolute;right:22px;top:45px;font-size:48px}
+.lightButton,.primaryButton{border:0;border-radius:15px;font-weight:900;padding:14px 18px}
+.lightButton{background:#e9fff3;color:#082218;margin-top:10px}
+.primaryButton{width:100%;background:var(--green);color:#042115;margin-top:16px}
+.statsGrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.statCard{background:#0d1c15;border:1px solid var(--line);border-radius:19px;padding:15px;min-height:113px;display:flex;flex-direction:column}
+.statCard span{font-size:20px}.statCard strong{font-size:26px;margin-top:auto}.statCard small,.muted{color:var(--muted)}
+.sectionCard{padding:19px;margin-bottom:14px}
+.sectionCard h2,.sectionCard h3{margin:7px 0 14px}
+.sectionHeader{display:flex;justify-content:space-between;align-items:center}
+.textButton{background:none;border:0;color:var(--green);font-weight:800}
+.miniWeek{display:flex;justify-content:space-between;gap:6px}
+.miniDay{display:flex;flex-direction:column;align-items:center;gap:9px;color:#a7bbb1;font-weight:800;font-size:12px}
+.miniDay i{width:9px;height:9px;border-radius:50%}.activeDot{background:var(--green)}.restDot{background:#536960}.cardioDot{background:var(--yellow)}
+.photoStrip{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:11px 0}
+.photoStrip img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
+.scheduleList{display:flex;flex-direction:column;gap:8px}
+.scheduleItem{width:100%;border:1px solid var(--line);border-radius:16px;background:#0b1812;color:white;padding:15px;display:grid;grid-template-columns:48px 1fr auto;align-items:center;text-align:left}
+.scheduleItem b{color:var(--green)}.scheduleItem span{font-weight:750}.scheduleItem em{font-style:normal;color:var(--muted);font-size:10px;letter-spacing:.12em}
+.safetyNote{margin-top:15px;background:#2a2111;border-left:4px solid var(--yellow);border-radius:12px;padding:13px;color:#eedfb8;font-size:13px;line-height:1.5}
+.workoutHeader{padding:19px;margin-bottom:12px}.workoutHeader h2{font-size:30px;margin:7px 0}.workoutHeader>p:not(.eyebrow){color:var(--muted)}
+.segmented{display:flex;background:#06100c;border:1px solid var(--line);border-radius:14px;padding:4px;margin-bottom:18px}
+.segmented button{flex:1;border:0;border-radius:10px;background:transparent;color:#7f9a8d;padding:9px;font-weight:800}.segmented button.selected{background:var(--green);color:#062116}
+.progressTrack{height:8px;background:#20362c;border-radius:99px;overflow:hidden;margin-top:15px}.progressTrack span{height:100%;display:block;background:var(--green);border-radius:99px}
+.exerciseList{display:flex;flex-direction:column;gap:10px}
+.exerciseCard{background:#0d1b15;border:1px solid var(--line);border-radius:20px;padding:15px;transition:.2s}.exerciseDone{border-color:#16d98b;background:#0d2519}
+.exerciseTop{display:flex;gap:11px;align-items:center}.number{width:34px;height:34px;border-radius:11px;background:#173226;color:var(--green);display:grid;place-items:center;font-weight:900}
+.exerciseTop h3{margin:0 0 4px}.exerciseTop p{margin:0;color:var(--muted);font-size:12px}.exerciseTop>div:nth-child(2){flex:1}
+.doneButton{width:33px;height:33px;border-radius:50%;border:1px solid #3e6552;background:#10241a;color:#072517;font-size:18px;font-weight:900}.exerciseDone .doneButton{background:var(--green)}
+.setGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:14px}.setGrid>div{background:#07110d;border:1px solid #1b3328;border-radius:12px;padding:9px}
+.setGrid label{display:block;color:#789285;font-size:9px;font-weight:850;letter-spacing:.1em;margin-bottom:6px}.setGrid strong{font-size:18px}
+.setGrid input{width:100%;padding:0;background:none;border:0;color:white;font-size:17px;font-weight:850;outline:none}
+.coachTip{color:#9eb3a8;font-size:12px;line-height:1.45;margin:12px 0 0}
+.timerCard{padding:17px;margin-top:12px;display:flex;justify-content:space-between;align-items:center}.timerCard h2{font-variant-numeric:tabular-nums;font-size:32px;margin:4px 0}
+.timerButtons{display:flex;gap:6px}.timerButtons button{border:1px solid var(--line);background:#132a1f;color:white;border-radius:11px;padding:9px;font-weight:800;font-size:11px}
+.stickyFinish{position:sticky;bottom:92px;z-index:5;box-shadow:0 10px 30px #000b}
+.bigMetric{font-size:48px;font-weight:900;color:var(--green)}.bigMetric span{display:block;font-size:13px;color:var(--muted);font-weight:600}
+.chartBars{height:180px;display:flex;align-items:end;gap:9px;margin-top:18px}.chartBars>div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:end;align-items:center;gap:6px}
+.chartBars span{width:100%;max-width:32px;background:linear-gradient(var(--green),#0b6a43);border-radius:8px 8px 3px 3px}.chartBars small{color:var(--muted)}
+.historyRow{display:flex;gap:11px;align-items:center;padding:12px 0;border-bottom:1px solid #1d3329}.historyRow div{display:flex;flex-direction:column}.historyRow small{color:var(--muted);margin-top:3px}
+.profileHero{text-align:center;margin-bottom:20px}.largeAvatar{width:78px;height:78px;border-radius:25px;font-size:28px;margin:0 auto 10px}.profileHero h2{margin:0}.profileHero p{color:var(--muted)}
+label{display:block;color:#9ab0a5;font-size:12px;font-weight:750;margin:12px 0 6px}
+input,select{width:100%;border:1px solid var(--line);background:#07110d;color:white;border-radius:13px;padding:13px;outline:none}
+.twoCol{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dangerButton{width:100%;border:1px solid #713d3d;background:#291515;color:#ffb8b8;border-radius:14px;padding:13px;margin-top:9px;font-weight:800}
+.bottomNav{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:min(720px,100%);display:flex;background:#07110df2;border-top:1px solid var(--line);backdrop-filter:blur(18px);padding:8px 6px calc(8px + env(safe-area-inset-bottom));z-index:20}
+.bottomNav button{flex:1;border:0;background:none;color:#6f8a7d;padding:7px 2px}.bottomNav button span{display:block;font-size:21px}.bottomNav button small{font-size:10px;font-weight:800}.bottomNav button.active{color:var(--green)}
+.onboarding{min-height:100vh;max-width:650px;margin:auto;padding:calc(48px + env(safe-area-inset-top)) 18px 30px;background:radial-gradient(circle at 80% 10%,#1c5b3d 0,transparent 32%)}
+.brandMark{width:66px;height:66px;border-radius:21px;background:var(--green);color:#042116;display:grid;place-items:center;font-size:24px;font-weight:1000;margin-bottom:28px}
+.onboarding h1{font-size:44px;line-height:1.02;margin:10px 0 15px}.lead{color:#aec2b7;line-height:1.55;max-width:540px}
+.setupCard{margin-top:28px;background:#0c1b14;border:1px solid var(--line);border-radius:25px;padding:19px}
+@media(min-width:700px){.content{padding:14px 20px}.heroCard{padding:28px}.statsGrid{grid-template-columns:repeat(4,1fr)}.statCard{min-height:135px}.onboarding{padding-top:80px}}

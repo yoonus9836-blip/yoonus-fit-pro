@@ -1,0 +1,13 @@
+YOONUS FIT PRO - START HERE
+
+1. Install Node.js from nodejs.org (version 20 or newer).
+2. Extract this ZIP.
+3. Open the extracted folder.
+4. Click the folder address bar, type cmd, press Enter.
+5. Run:
+   npm install
+6. Then run:
+   npm run dev
+7. Open http://localhost:3000
+
+To put it online, upload the project to GitHub and deploy with Vercel.
